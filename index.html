@@ -115,6 +115,21 @@ section{padding:36px 0}
 .ol1{font-size:17px;font-weight:800;color:var(--navy);line-height:1.65}
 .ol2{font-size:13.5px;color:#3d566f;margin-top:5px}
 @media(max-width:799px){.ol1{font-size:15.5px}.offercard{padding:16px 15px;gap:12px}.ogift{width:42px;height:42px;border-radius:13px}}
+
+header .wrap{height:68px}
+header img{height:52px}
+footer img{height:76px}
+.proof{background:linear-gradient(180deg,#dcecfb 0%,#eff8ff 100%)}
+.bkform{position:relative;margin-top:24px;display:grid;gap:12px;text-align:right}
+.bkform .fld{display:grid;gap:6px}
+.bkform label{font-size:13px;font-weight:700;color:#cfe6f7}
+.bkform input,.bkform select{width:100%;border:0;border-radius:14px;padding:13px 14px;font-size:15px;font-family:inherit;color:var(--navy);background:#fff;box-shadow:0 2px 0 rgba(0,0,0,.06);appearance:none;-webkit-appearance:none}
+.bkform select{background-image:linear-gradient(45deg,transparent 50%,var(--navy) 50%),linear-gradient(135deg,var(--navy) 50%,transparent 50%);background-position:calc(0% + 18px) calc(50% + 2px),calc(0% + 23px) calc(50% + 2px);background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.bkform input:focus,.bkform select:focus{outline:3px solid rgba(43,179,211,.55)}
+.bkform .err{outline:2px solid #ff9a9a;background:#fff6f6}
+.bkform button{width:100%;justify-content:center;border:0;cursor:pointer;margin-top:4px;font-family:inherit}
+.fnote{font-size:12.5px;color:#bfd9ee;margin-top:2px}
+@media(min-width:620px){.bkform{grid-template-columns:1fr 1fr}.bkform .full{grid-column:1/-1}}
 </style></head><body>
 <header><div class="wrap"><img src="logo.png" alt="Top Clean"><a class="btn wa" href="https://wa.me/201503347335?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2/%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%A8%20%D9%83%D9%84%D9%8A%D9%86">احجز واتساب</a></div></header>
 
@@ -145,6 +160,13 @@ section{padding:36px 0}
 <h2>احجز دلوقتي</h2><p>اسأل عن عرض الأسبوع 😉 (داخل الإسماعيلية)</p>
 <span class="num">01503347335</span>
 <div class="cta"><a class="btn wa" href="https://wa.me/201503347335?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2/%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%A8%20%D9%83%D9%84%D9%8A%D9%86">ابعت واتساب</a><a class="btn call" href="tel:01503347335">اتصال</a></div>
+<form class="bkform" id="bkform" novalidate>
+<div class="fld"><label for="f-name">الاسم</label><input id="f-name" type="text" autocomplete="name" placeholder="اسمك"></div>
+<div class="fld"><label for="f-phone">التليفون</label><input id="f-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"></div>
+<div class="fld full"><label for="f-addr">العنوان</label><input id="f-addr" type="text" autocomplete="street-address" placeholder="العنوان بالتفصيل"></div>
+<div class="fld full"><label for="f-serv">الخدمة</label><select id="f-serv"><option value="">اختار الخدمة</option><option>تنظيف انتريه</option><option>تنظيف صالون</option><option>تنظيف ركنة</option><option>تنظيف مراتب</option></select></div>
+<div class="full"><button type="submit" class="btn wa">ابعت الطلب على واتساب</button><p class="fnote">هيفتح واتساب برسالة فيها بياناتك، دوس إرسال وهنرد عليك.</p></div>
+</form>
 </div></div></section>
 <section class="how"><div class="wrap"><h2>الحجز سهل</h2><p class="sub">ثلاث خطوات وتخلّص.</p>
 <div class="steps">
@@ -153,7 +175,7 @@ section{padding:36px 0}
 <div class="step"><h3>بنجيلك لحد البيت</h3><p>نغسل ونعقّم عندك، وتشوف النتيجة قدامك.</p></div>
 </div></div></section>
 
-<section><div class="wrap"><h2>شوف الفرق بنفسك</h2><p class="sub">صور حقيقية من شغلنا.</p>
+<section class="proof"><div class="wrap"><h2>شوف الفرق بنفسك</h2><p class="sub">صور حقيقية من شغلنا.</p>
 <div class="gal">
 <figure><img src="sofa-post-2.jpg" alt="قبل وبعد غسيل كنبة بالمنزل" loading="lazy"><figcaption>غسيل كنبة بالمنزل</figcaption></figure>
 </div></div></section>
@@ -212,6 +234,20 @@ function fix(){['photo','video','how'].forEach(function(k){var l=document.getEle
 show('howsec',C.how,function(x){var d=el('div','hi'),t=el('div');t.appendChild(el('h3','',x.title||''));if(x.text)t.appendChild(el('p','',x.text));d.appendChild(t);if(x.image)d.appendChild(img(x.image,x.title));return d});
 show('photosec',C.photos,function(x){return img(typeof x==='string'?x:x.src,x.alt||'صورة من شغل توب كلين')});
 show('videosec',C.videos,function(x){var v=el('video');v.controls=true;v.preload='metadata';v.playsInline=true;v.src=typeof x==='string'?x:x.src;if(x.poster)v.poster=x.poster;v.onerror=function(){v.parentNode&&v.parentNode.removeChild(v);fix()};return v});
+})();
+
+(function(){var f=document.getElementById('bkform');if(!f)return;
+var WA='https://wa.me/201503347335?text=';
+function v(id){var e=document.getElementById(id);return (e.value||'').trim()}
+f.addEventListener('submit',function(ev){ev.preventDefault();
+var name=v('f-name'),phone=v('f-phone'),addr=v('f-addr'),serv=v('f-serv'),bad=null;
+[['f-name',name],['f-phone',phone],['f-addr',addr],['f-serv',serv]].forEach(function(p){
+var el=document.getElementById(p[0]);var empty=!p[1];el.classList.toggle('err',empty);if(empty&&!bad)bad=el});
+if(bad){bad.focus();return}
+var msg='السلام عليكم، طلب حجز في توب كلين\n'+'الاسم: '+name+'\n'+'العنوان: '+addr+'\n'+'التليفون: '+phone+'\n'+'الخدمة: '+serv;
+window.location.href=WA+encodeURIComponent(msg)});
+['f-name','f-phone','f-addr','f-serv'].forEach(function(id){var el=document.getElementById(id);
+['input','change'].forEach(function(e){el.addEventListener(e,function(){el.classList.remove('err')})})});
 })();
 </script>
 </body></html>
