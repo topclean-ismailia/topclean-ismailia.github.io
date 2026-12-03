@@ -2,11 +2,23 @@
 // photos: put files in media/photos/ and list them, e.g. "media/photos/1.jpg"
 // videos: put files in media/videos/ (mp4), e.g. "media/videos/1.mp4"
 // how: steps for "طريقة شغلنا": { title: "...", text: "...", image: "media/photos/step1.jpg" } (image optional)
-// hero: photos for the top slideshow, e.g. "media/photos/1.jpg" (added after the two sofa posts).
+// hero: slides for the top slideshow. Each item is either a before/after pair
+//   { before: "media/photos/x-before.jpg", after: "media/photos/x-after.jpg" }
+//   or a single photo "media/photos/1.jpg". Add fit:"contain" to a pair if the
+//   photos are portrait and must not be cropped.
 // heroReplaceDefaults: true => show only the hero list, without the two sofa posts.
 window.SITE_MEDIA = {
-  hero: [],
-  heroReplaceDefaults: false,
+  hero: [
+    { before: "media/photos/green-before.jpg",    after: "media/photos/green-after.jpg" },
+    { before: "media/photos/beige-before.jpg",    after: "media/photos/beige-after.jpg" },
+    { before: "media/photos/mattress-before.jpg", after: "media/photos/mattress-after.jpg" },
+    { before: "media/photos/chair1-before.jpg",   after: "media/photos/chair1-after.jpg" },
+    { before: "media/photos/grey-before.jpg",     after: "media/photos/grey-after.jpg" },
+    { before: "media/photos/cream-before.jpg",    after: "media/photos/cream-after.jpg" },
+    { before: "media/photos/gold-before.jpg",     after: "media/photos/gold-after.jpg" },
+    { before: "media/photos/pink-before.jpg",     after: "media/photos/pink-after.jpg" }
+  ],
+  heroReplaceDefaults: true,
   photos: [],
   videos: [],
   how: []
