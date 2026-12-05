@@ -9,14 +9,14 @@
 // heroReplaceDefaults: true => show only the hero list, without the two sofa posts.
 window.SITE_MEDIA = {
   hero: [
-    { before: "media/photos/green-before.jpg?v=3",    after: "media/photos/green-after.jpg?v=3" },
-    { before: "media/photos/beige-before.jpg?v=3",    after: "media/photos/beige-after.jpg?v=3" },
-    { before: "media/photos/mattress-before.jpg?v=3", after: "media/photos/mattress-after.jpg?v=3" },
-    { before: "media/photos/chair1-before.jpg?v=3",   after: "media/photos/chair1-after.jpg?v=3" },
-    { before: "media/photos/grey-before.jpg?v=3",     after: "media/photos/grey-after.jpg?v=3" },
-    { before: "media/photos/cream-before.jpg?v=3",    after: "media/photos/cream-after.jpg?v=3" },
-    { before: "media/photos/gold-before.jpg?v=3",     after: "media/photos/gold-after.jpg?v=3" },
-    { before: "media/photos/pink-before.jpg?v=3",     after: "media/photos/pink-after.jpg?v=3" }
+    { before: "media/photos/green-before.jpg?v=4",    after: "media/photos/green-after.jpg?v=4" },
+    { before: "media/photos/beige-before.jpg?v=4",    after: "media/photos/beige-after.jpg?v=4" },
+    { before: "media/photos/mattress-before.jpg?v=4", after: "media/photos/mattress-after.jpg?v=4" },
+    { before: "media/photos/chair1-before.jpg?v=4",   after: "media/photos/chair1-after.jpg?v=4" },
+    { before: "media/photos/grey-before.jpg?v=4",     after: "media/photos/grey-after.jpg?v=4" },
+    { before: "media/photos/cream-before.jpg?v=4",    after: "media/photos/cream-after.jpg?v=4" },
+    { before: "media/photos/gold-before.jpg?v=4",     after: "media/photos/gold-after.jpg?v=4" },
+    { before: "media/photos/pink-before.jpg?v=4",     after: "media/photos/pink-after.jpg?v=4" }
   ],
   heroReplaceDefaults: true,
   photos: [],
