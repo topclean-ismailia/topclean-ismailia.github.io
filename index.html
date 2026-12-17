@@ -52,8 +52,8 @@ h1 em{font-style:normal;color:#8fe3f5}
 .pair{display:grid;grid-template-rows:1fr 1fr;gap:3px;height:100%;background:#12335f}
 .pair.single{grid-template-rows:1fr}
 .pp{position:relative;overflow:hidden;background:#0d2547}
-.pp .im{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat}
-.pp.contain .im{background-size:contain}
+.pp .im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;aspect-ratio:auto}
+.pp.contain .im{object-fit:contain}
 .pp .mask{position:absolute;inset:0;z-index:2}
 .pp .tag{position:absolute;z-index:3;top:10px;left:50%;transform:translateX(-50%);pointer-events:none;background:rgba(18,51,95,.82);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.2px}
 .pp.after .tag{background:rgba(31,127,191,.92)}
@@ -181,7 +181,7 @@ footer img{height:76px}
 <h1>كنبتك ومرتبتك <em>رجعوا جداد</em> من غير ما تتحرك من بيتك</h1>
 <p>بنجيلك لحد البيت في الإسماعيلية بالمعدات والأجهزة، وننضّف ونعقّم الكنب والمراتب والأنتريهات، وتشوف الفرق بنفسك قدام عينك.</p>
 <div class="cta"><a class="btn wa" href="https://wa.me/201503347335?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2/%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%A8%20%D9%83%D9%84%D9%8A%D9%86">كلمنا واتساب</a><a class="btn ghost" href="tel:01503347335">اتصل 01503347335</a></div></div>
-<div class="heroimg"><div class="car" dir="ltr" id="car" aria-roledescription="carousel" aria-label="صور من شغل توب كلين"><div class="track" id="ctrack" dir="ltr"><div class="slide"><div class="pair"><div class="pp" role="img" aria-label="قبل الغسيل - غسيل كنب بالإسماعيلية | توب كلين"><div class="im" style="background-image:url(&quot;media/photos/green-before.jpg?v=4&quot;)"></div><span class="tag">قبل</span><div class="mask"></div></div><div class="pp after" role="img" aria-label="بعد الغسيل - غسيل كنب بالإسماعيلية | توب كلين"><div class="im" style="background-image:url(&quot;media/photos/green-after.jpg?v=4&quot;)"></div><span class="tag">بعد</span><div class="mask"></div></div></div></div><div class="slide"><div class="pair"><div class="pp" role="img" aria-label="قبل الغسيل - غسيل كنب بالإسماعيلية | توب كلين"><div class="im" style="background-image:url(&quot;media/photos/beige-before.jpg?v=4&quot;)"></div><span class="tag">قبل</span><div class="mask"></div></div><div class="pp after" role="img" aria-label="بعد الغسيل - غسيل كنب بالإسماعيلية | توب كلين"><div class="im" style="background-image:url(&quot;media/photos/beige-after.jpg?v=4&quot;)"></div><span class="tag">بعد</span><div class="mask"></div></div></div></div></div><button type="button" class="nav l" id="cprev" aria-label="الصورة السابقة">&#8249;</button><button type="button" class="nav r" id="cnext" aria-label="الصورة التالية">&#8250;</button><div class="dots" id="cdots"></div></div></div>
+<div class="heroimg"><div class="car" dir="ltr" id="car" aria-roledescription="carousel" aria-label="صور من شغل توب كلين"><div class="track" id="ctrack" dir="ltr"><div class="slide"><div class="pair"><div class="pp"><img class="im" src="media/photos/green-before.jpg?v=4" alt="قبل الغسيل: كنبة خضراء - توب كلين" draggable="false"><span class="tag">قبل</span><div class="mask"></div></div><div class="pp after"><img class="im" src="media/photos/green-after.jpg?v=4" alt="بعد الغسيل: كنبة خضراء - توب كلين" draggable="false"><span class="tag">بعد</span><div class="mask"></div></div></div></div><div class="slide"><div class="pair"><div class="pp"><img class="im" src="media/photos/beige-before.jpg?v=4" alt="قبل الغسيل: كنبة بيج - توب كلين" draggable="false"><span class="tag">قبل</span><div class="mask"></div></div><div class="pp after"><img class="im" src="media/photos/beige-after.jpg?v=4" alt="بعد الغسيل: كنبة بيج - توب كلين" draggable="false"><span class="tag">بعد</span><div class="mask"></div></div></div></div></div><button type="button" class="nav l" id="cprev" aria-label="الصورة السابقة">&#8249;</button><button type="button" class="nav r" id="cnext" aria-label="الصورة التالية">&#8250;</button><div class="dots" id="cdots"></div></div></div>
 </div>
 <svg class="wave" viewBox="0 0 1200 50" preserveAspectRatio="none"><path d="M0 30 Q300 0 600 25 T1200 20 V50 H0Z" fill="#fff"/></svg></div>
 
@@ -250,17 +250,16 @@ footer img{height:76px}
 <script>
 (function(){var t=document.getElementById('ctrack'),car=document.getElementById('car'),dots=document.getElementById('cdots');
 var C=window.SITE_MEDIA||{};
-function panel(src,label,extra,aria){var p=document.createElement('div');p.className='pp'+(extra?' '+extra:'');
-p.setAttribute('role','img');p.setAttribute('aria-label',aria||label);
-var im=document.createElement('div');im.className='im';im.style.backgroundImage='url("'+src+'")';
+function panel(src,label,extra,alt){var p=document.createElement('div');p.className='pp'+(extra?' '+extra:'');
+var im=document.createElement('img');im.className='im';im.src=src;im.alt=alt||label;im.draggable=false;im.decoding='async';
 var tg=document.createElement('span');tg.className='tag';tg.textContent=label;
 var mk=document.createElement('div');mk.className='mask';
 p.appendChild(im);p.appendChild(tg);p.appendChild(mk);return p}
 function mkslide(x){var d=document.createElement('div');d.className='slide';var w=document.createElement('div');w.className='pair';
 if(typeof x==='string'||x.src){w.className='pair single';d.className='slide single';w.appendChild(panel(typeof x==='string'?x:x.src,(x&&x.alt)||'صورة من شغل توب كلين',(x&&x.fit)||'',(x&&x.alt)||'صور قبل وبعد غسيل كنب ومراتب بالإسماعيلية - توب كلين'))}
 else{var ex=(x.fit==='contain')?'contain':'';
-w.appendChild(panel(x.before,x.beforeLabel||'قبل',ex,'قبل الغسيل - غسيل كنب ومراتب بالإسماعيلية | توب كلين'));
-w.appendChild(panel(x.after,x.afterLabel||'بعد',ex+' after','بعد الغسيل - غسيل كنب ومراتب بالإسماعيلية | توب كلين'))}
+w.appendChild(panel(x.before,x.beforeLabel||'قبل',ex,x.beforeAlt||'قبل الغسيل - غسيل كنب ومراتب بالإسماعيلية | توب كلين'));
+w.appendChild(panel(x.after,x.afterLabel||'بعد',ex+' after',x.afterAlt||'بعد الغسيل - غسيل كنب ومراتب بالإسماعيلية | توب كلين'))}
 d.appendChild(w);return d}
 if(C.heroReplaceDefaults&&C.hero&&C.hero.length)t.innerHTML='';
 (C.hero||[]).forEach(function(x){t.appendChild(mkslide(x))});
